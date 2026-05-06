@@ -39,22 +39,22 @@ main{
 }
 .pro{
     background: rgb(189, 206, 222);
-    max-width:63%;
+    max-width:100%;
     margin-left: 0px;
 }
 .rob{
     background: rgb(189, 206, 222);
-    max-width:63%;
+    max-width:100%;
     margin-left: 0px;
 }
 .int{
     background: rgb(189, 206, 222);
-    max-width:63%;
+    max-width:100%;
     margin-left: 0px;
 }
 .isk{
     background: rgb(189, 206, 222);
-    max-width:63%;
+    max-width:100%;
     margin-left: 0px;
 }
 footer{
